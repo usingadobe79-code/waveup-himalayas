@@ -1,14 +1,13 @@
 ---
-overview: |-
-  The Annapurna Base Camp Trek is one of Nepal’s most iconic Himalayan adventures. Also known as the ABC Trek, it takes you deep into the Annapurna Sanctuary—a stunning glacial amphitheater surrounded by towering peaks like Annapurna I (8,091 m), Machhapuchhre (Fishtail), and Annapurna South. Starting and ending in Pokhara, this moderate teahouse trek typically lasts 7 to 12 days and reaches a maximum altitude of 4,130 m (13,550 ft) at Annapurna Base Camp.
 title: Annapurna Base Camp Trek
 regionKey: annapurna
 serviceKey: trekking
 price: 800
 originalPrice: 100
 offerLabel: ''
-image: /images/packages/37bbb1b4-0f3e-46c9-be40-38d98ea8b44d.png
+image: /images/packages/Annapurna-Circuit-6-1600x1067--1-.jpeg
 blurb: Climb through terraced valleys and rhododendron forest into the sweeping mountain amphitheatre of the Annapurna sanctuary.
+overview: The Annapurna Base Camp Trek is one of Nepal’s most iconic Himalayan adventures. Also known as the ABC Trek, it takes you deep into the Annapurna Sanctuary—a stunning glacial amphitheater surrounded by towering peaks like Annapurna I (8,091 m), Machhapuchhre (Fishtail), and Annapurna South. Starting and ending in Pokhara, this moderate teahouse trek typically lasts 7 to 12 days and reaches a maximum altitude of 4,130 m (13,550 ft) at Annapurna Base Camp.
 seoTitle: ''
 seoDescription: ''
 featured: true
