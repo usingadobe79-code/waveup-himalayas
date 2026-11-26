@@ -38,7 +38,7 @@ This guide explains what winter in Nepal really looks like, which treks work wel
 
 ## Why Nepal Makes Sense as a Winter Escape for Nordic Travellers
 
-![Nepal in Winter](/images/blog/3317990489_2420ac833d_b_20190128110205%20%281%29-002.jpg "Nepal in Winter")
+![Nepal in Winter](/images/blog/GettyImages-452404721--002.jpg "Nepal in Winter")
 
 The appeal is not that Nepal is “warm” everywhere in winter. It is that Nepal offers a **different kind of winter** — one with more daylight, more sunshine and a completely different landscape.
 
