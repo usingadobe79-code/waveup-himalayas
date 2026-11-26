@@ -38,7 +38,7 @@ This guide explains what winter in Nepal really looks like, which treks work wel
 
 ## Why Nepal Makes Sense as a Winter Escape for Nordic Travellers
 
-<figure><img src="/images/blog/3317990489_2420ac833d_b_20190128110205%20%281%29-002.jpg" alt="Nepal in Winter" title="Nepal in Winter"><figcaption>Clear winter skies over the Himalayas — the kind of view Nordic travellers cross the world for.</figcaption></figure>
+![Nepal in Winter](/images/blog/3317990489_2420ac833d_b_20190128110205%20%281%29-002.jpg "Nepal in Winter")
 
 The appeal is not that Nepal is “warm” everywhere in winter. It is that Nepal offers a **different kind of winter** — one with more daylight, more sunshine and a completely different landscape.
 
@@ -56,7 +56,7 @@ Winter in Nepal runs roughly from **December to February**, with January usually
 
 **Kathmandu and the Lowlands**
 
-<figure><img src="/images/blog/winter-in-kathmandu.jpg" alt="Winter in Kathmandu" title="Winter in Kathmandu"><figcaption>For Nordic travellers, Kathmandu’s winter sun is a welcome change from the dark northern season.</figcaption></figure>
+![Winter in Kathmandu](/images/blog/winter-in-kathmandu.jpg "Winter in Kathmandu")
 
 Kathmandu sits at around 1,350 metres. Winter mornings can be chilly, with temperatures near **0–3°C** in January, but afternoons are often pleasant. The valley is dry, and rainfall is very low compared with the monsoon months. This makes winter a comfortable time for cultural sightseeing, visiting heritage sites and exploring local markets — especially if you layer up and plan indoor breaks in the middle of the day.
 
@@ -64,7 +64,7 @@ Pokhara, at a lower elevation, is generally milder. December and January daytime
 
 **The Hills and Trekking Trails**
 
-<figure><img src="/images/blog/short-khumai-danda-winter-trek-nepal%20%282%29-001.jpg" alt="Khumaidada Winter Trek" title="Khumaidada Winter Trek"><figcaption> Khumai Danda in winter — a quiet ridge at 3,245 m with Machhapuchhre filling the skyline.</figcaption></figure>
+![Khumaidada Winter Trek](/images/blog/short-khumai-danda-winter-trek-nepal%20%282%29-001.jpg "Khumaidada Winter Trek")
 
 At trekking elevations around **2,000–3,000 metres**, winter days can still be pleasant in the sun, but mornings and evenings are cold. Trails are generally dry, and the risk of rain is low. Snow becomes more likely as you go higher, especially from late December into February.
 
@@ -86,12 +86,14 @@ Winter trekking is the main reason many Nordic travellers choose Nepal between D
 
 For travellers who want a winter trek without committing to extreme altitude, these routes are good starting points:
 
-- **Ghorepani Poon Hill Trek** — A shorter, lower-altitude trek with sunrise views over the Annapurna range. Winter can bring cold nights and some snow, but the route is generally manageable with good layers. It is a strong choice for a first Nepal winter trek.
-- **Annapurna Base Camp Trek** — A classic teahouse trek that can work in winter when snow is manageable, though conditions near the sanctuary can change. It is best approached with a flexible itinerary and a guide who knows the current trail situation.
-- **Everest Base Camp Trek** — Possible in winter, but very cold above Namche, with potential flight delays and frozen water at higher teahouses. It suits experienced cold-weather trekkers who are prepared for serious winter conditions.
+![Everest Base Camp Trek](/images/blog/Everest-Base-Camp-Header.jpg "Everest Base Camp Trek")
+
+- **[Ghorepani Poon Hill Trek](https://waveuphimalayas.com/packages/ghorepani-poon-hill-trek/)** — A shorter, lower-altitude trek with sunrise views over the Annapurna range. Winter can bring cold nights and some snow, but the route is generally manageable with good layers. It is a strong choice for a first Nepal winter trek.
+- [**Annapurna Base Camp Trek** ](https://waveuphimalayas.com/packages/annapurna-base-camp-trek/)— A classic teahouse trek that can work in winter when snow is manageable, though conditions near the sanctuary can change. It is best approached with a flexible itinerary and a guide who knows the current trail situation.
+- [**Everest Base Camp Trek** ](https://waveuphimalayas.com/packages/everest-base-camp-trek/)— Possible in winter, but very cold above Namche, with potential flight delays and frozen water at higher teahouses. It suits experienced cold-weather trekkers who are prepared for serious winter conditions.
 - **Lower Everest and Langtang routes** — Quieter alternatives that avoid the highest passes and offer a more moderate winter experience. Some higher lodges may close, so local checks are essential.
 
-For travellers who want the Himalayan view without a long winter trek, the **Everest Base Camp Heli Tour** is a weather-dependent but time-efficient option that gives you a close look at the Khumbu without committing to a multi-day cold-weather trek.
+For travellers who want the Himalayan view without a long winter trek, the **[Everest Base Camp Heli Tour](https://waveuphimalayas.com/packages/everest-base-camp-heli-trek/)** is a weather-dependent but time-efficient option that gives you a close look at the Khumbu without committing to a multi-day cold-weather trek.
 
 **Treks That Need Extra Care in Winter**
 
@@ -108,6 +110,8 @@ These routes are not “forbidden,” but they require conservative decision-mak
 ## A Different Kind of Winter Culture: Festivals and Everyday Life
 
 Winter in Nepal is not a dead season culturally. It is a season of **Lhosar** celebrations, which are new-year festivals for different Himalayan communities.
+
+![Tamu Lhosar](/images/blog/470053492_1256685425390783_7343171223684170612_n-001.jpg "Tamu Lhosar")
 
 - **Tamu Lhosar** — The Gurung New Year, usually around **30 December**.
 - **Sonam Lhosar** — The Tamang New Year, usually in **January or February**.
