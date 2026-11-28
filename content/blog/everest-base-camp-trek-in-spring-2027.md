@@ -121,7 +121,7 @@ Our package includes the two permits for this route, and we handle the paperwork
 
 See our guide to [Everest Base Camp trek permits](https://waveuphimalayas.com/blog/permits-for-everest-base-camp-trek/).
 
-**Nepal visa:** most nationalities can get one on arrival in Kathmandu. Bring a passport valid for at least 6 months, a passport photo and cash for the fee. Published tourist visa fees are [US$30 for 15 days and US$50 for 30 days](https://www.magicalnepal.com/blog/nepal-visa-requirements/). We suggest the 30-day visa to allow for delays. Check current rules for your nationality before you fly.
+**Nepal visa:** most nationalities can get one on arrival in Kathmandu. Bring a passport valid for at least 6 months, a passport photo and cash for the fee. Published tourist visa fees are US$30 for 15 days and US$50 for 30 days. We suggest the 30-day visa to allow for delays. Check current rules for your nationality before you fly.
 
 **Do you need a guide?** Online advice on how the guide rule applies in the Khumbu is mixed. Rules can change, so check the current position before travelling. Every departure of this package includes a government-licensed guide, and we strongly recommend one for your safety. We also offer a fully guided option with a female guide for solo women travelers.
 
