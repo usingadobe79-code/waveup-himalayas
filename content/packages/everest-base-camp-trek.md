@@ -2,8 +2,8 @@
 title: Everest Base Camp Trek
 regionKey: everest
 serviceKey: trekking
-price: 1550
-originalPrice: null
+price: 1320
+originalPrice: 1550
 offerLabel: ''
 image: /images/packages/12-Days-Everest-base-Camp-trek.jpeg
 blurb: 13-day guided Everest Base Camp Trek from Kathmandu to 5,364 m and Kala Patthar (5,545 m). Permits, Lukla flights & teahouses included. From $1,550.
