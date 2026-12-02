@@ -1,6 +1,4 @@
 ---
-overview: |-
-  The Annapurna Circuit Trek is a 14-day guided Himalayan journey through Nepal’s most diverse trekking landscape — from the green Marsyangdi Valley to the dry alpine valleys of Mustang. Starting with a scenic drive from Kathmandu to Dharapani, you’ll trek through traditional villages, cross the legendary Thorong La Pass (5,416 m / 17,769 ft), visit the sacred Muktinath Temple, and descend through the quiet Lupra Valley to Jomsom. With a built-in acclimatization day in Manang, carefully paced daily walks, and expert guides, this moderate-to-strenuous Annapurna Circuit Trek is safe, scenic, and unforgettable.
 title: Annapurna Circuit Trek
 regionKey: annapurna
 serviceKey: trekking
@@ -9,11 +7,12 @@ originalPrice: null
 offerLabel: ''
 image: /images/packages/30ddd8ba818cdcb52efd5eb0a017bcdb.jpg
 blurb: Trek the Annapurna Circuit in 14 days with WaveUp Himalayas. Cross Thorong La Pass (5,416m), visit Manang & Muktinath. Guided trek, permits & breakfast included.
+overview: The Annapurna Circuit Trek is a 14-day guided Himalayan journey through Nepal’s most diverse trekking landscape — from the green Marsyangdi Valley to the dry alpine valleys of Mustang. Starting with a scenic drive from Kathmandu to Dharapani, you’ll trek through traditional villages, cross the legendary Thorong La Pass (5,416 m / 17,769 ft), visit the sacred Muktinath Temple, and descend through the quiet Lupra Valley to Jomsom. With a built-in acclimatization day in Manang, carefully paced daily walks, and expert guides, this moderate-to-strenuous Annapurna Circuit Trek is safe, scenic, and unforgettable.
 seoTitle: Annapurna Circuit Trek – 14 Days | WaveUp Himalayas
 seoDescription: Trek the Annapurna Circuit in 14 days with WaveUp Himalayas. Cross Thorong La Pass (5,416m), visit Manang & Muktinath. Guided trek, permits & breakfast included.
 featured: true
 draft: false
-itinerarySummary: The Annapurna Circuit Trek is a 14-day guided Himalayan journey through Nepal’s most diverse trekking landscape — from the green Marsyangdi Valley to the dry alpine valleys of Mustang. Starting with a scenic drive from Kathmandu to Dharapani, you’ll trek through traditional villages, cross the legendary Thorong La Pass (5,416 m / 17,769 ft), visit the sacred Muktinath Temple, and descend through the quiet Lupra Valley to Jomsom. With a built-in acclimatization day in Manang, carefully paced daily walks, and expert guides, this moderate-to-strenuous Annapurna Circuit Trek is safe, scenic, and unforgettable.
+itinerarySummary: The Annapurna Circuit Trek is  14-day guided Himalayan journey through Nepal’s most diverse trekking landscape — from the green Marsyangdi Valley to the dry alpine valleys of Mustang. Starting with a scenic drive from Kathmandu to Dharapani, you’ll trek through traditional villages, cross the legendary Thorong La Pass (5,416 m / 17,769 ft), visit the sacred Muktinath Temple, and descend through the quiet Lupra Valley to Jomsom. With a built-in acclimatization day in Manang, carefully paced daily walks, and expert guides, this moderate-to-strenuous Annapurna Circuit Trek is safe, scenic, and unforgettable.
 itineraryHighlights:
   - Cross Thorong La Pass (5,416 m / 17,769 ft) — the highest point and defining achievement of the Annapurna Circuit Trek
   - Experience Nepal’s dramatic landscape change, from the green Marsyangdi Valley to the dry alpine valleys of Manang and Mustang
