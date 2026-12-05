@@ -218,6 +218,8 @@ Find more detail in our [Manaslu Circuit Trek guide to cost, permits, packing an
 
 ## Where can you stay and what can you eat on the Manaslu trail?
 
+![Tea Houses in the Manaslu Trail](/images/blog/tea-house-accommodation-manaslu-circuit-1-1025.jpg "Tea Houses in the Manaslu Trail")
+
 After a long day beside the Budhi Gandaki, a warm meal and a bed are welcome sights. Family-run teahouses line the Manaslu trail, offering simple comfort and a close look at mountain life.
 
 **Teahouse accommodation**
