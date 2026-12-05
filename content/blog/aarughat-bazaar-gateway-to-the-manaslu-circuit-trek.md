@@ -78,11 +78,13 @@ Aarughat is culturally rich, with traditions that bring the bazaar and surroundi
 
 **Lakhe Nach**
 
-![Lakhe Dance in Aarughat Bazaar ](/images/blog/891929286_1555341103278692_2460823545344964764_n-001.jpg "Lakhe Dance in Aarughat Bazaar ")
+![Lakhe Dance in Aarughat Bazaar](/images/blog/891929286_1555341103278692_2460823545344964764_n-001.jpg "Lakhe Dance in Aarughat Bazaar")
 
 Lakhe Nach is a lively masked dance rooted in Newar culture. The dancer's fierce mask, flowing hair and energetic steps, driven by drums and cymbals, draw crowds into the streets.
 
 **Gai Jatra**
+
+![Gai jatra Celebration in Aarughat ](/images/blog/475817768_1167433174955802_3919785597105031512_n-001.jpg "Gai jatra Celebration in Aarughat ")
 
 Gai Jatra honours family members who died during the past year. Remembrance blends with processions, costumes and humour. It falls the day after Janai Purnima, usually in August.
 
