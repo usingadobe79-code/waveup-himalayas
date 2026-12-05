@@ -159,6 +159,8 @@ See our full [14-day Manaslu Circuit Trek package](https://waveuphimalayas.com/p
 
 ## What are the highlights of the Manaslu trek beyond Arughat Bazaar?
 
+![Larkya La Pass](/images/blog/large_b8deda675951a8ebb4f1156d0999a554-001.jpg "Larkya La Pass")
+
 - **Budhi Gandaki gorge:** suspension bridges, waterfalls and stone stairways.
 - **Nubri villages:** Tibetan Buddhist culture, monasteries and mani walls from Deng upward.
 - **Lho and Samagaun:** memorable views of Mount Manaslu.
