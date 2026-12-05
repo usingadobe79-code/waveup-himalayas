@@ -78,6 +78,8 @@ Aarughat is culturally rich, with traditions that bring the bazaar and surroundi
 
 **Lakhe Nach**
 
+![Lakhe Dance in Aarughat Bazaar ](/images/blog/891929286_1555341103278692_2460823545344964764_n-001.jpg "Lakhe Dance in Aarughat Bazaar ")
+
 Lakhe Nach is a lively masked dance rooted in Newar culture. The dancer's fierce mask, flowing hair and energetic steps, driven by drums and cymbals, draw crowds into the streets.
 
 **Gai Jatra**
