@@ -48,7 +48,7 @@ From Lukla (about 2,840 m), the first day is a gentle introduction. You walk dow
 
 ### 2. Sagarmatha National Park and suspension bridges
 
-![Sagarmatha National Park ](/images/blog/ama-dablam-from-sagarmatha-national-park-001.jpg "Sagarmatha National Park ")
+![Sagarmatha National Park](/images/blog/ama-dablam-from-sagarmatha-national-park-001.jpg "Sagarmatha National Park")
 
 [Sagarmatha National Park](https://waveuphimalayas.com/blog/sagarmatha-national-park/) is a UNESCO World Heritage Site. The trail follows the Dudh Koshi River through pine and rhododendron forest. Bridges hung with prayer flags carry you across deep gorges.
 
@@ -64,7 +64,7 @@ The climb from Phakding takes about 5 to 6 hours and ends with a long, steep asc
 
 ### 4. Everest viewpoints and Khumjung village
 
-![ Khumjung village](/images/blog/841c600b8524128d5383705f6aab86cef2a4164abb94edb841ee15d76f347844-001.opt.jpg " Khumjung village")
+![Khumjung village](/images/blog/841c600b8524128d5383705f6aab86cef2a4164abb94edb841ee15d76f347844-001.opt.jpg "Khumjung village")
 
 On the rest day, we hike to a viewpoint at about 3,880 m for an early look at Everest. Nearby Khumjung offers a quieter picture of village life, with stone houses, a monastery and a school founded by Sir Edmund Hillary.
 
@@ -80,19 +80,19 @@ The trail from Namche drops to Phunki Tenga before a steady climb through forest
 
 ![Dingboche (4,410 m)](/images/blog/Dingboche-Village-1025.opt.jpg "Dingboche (4,410 m)")
 
-Dingboche (4,410 m) is known for its stone-walled fields. Your second acclimatisation hike climbs Nangkartshang Peak (5,083 m), with views of Makalu, Lhotse and Ama Dablam. Learn how we plan [acclimatisation in Namche and Dingboche](https://waveuphimalayas.com/blog/ebc-acclimatization-in-namche-dingboche/).
+Dingboche (4,410 m) is known for its stone-walled fields. Your second acclimatisation hike climbs Nangkartshang Peak (5,083 m), with views of Makalu, Lhotse and Ama Dablam. Learn how we plan [acclimatization in Namche and Dingboche](https://waveuphimalayas.com/blog/ebc-acclimatization-in-namche-dingboche/).
 
 On the way you pass through Pangboche and Somare, and the forest gives way to open alpine country. The acclimatisation hike follows the principle of climbing high and sleeping low. Walk slowly and turn back whenever your guide advises.
 
 ### 7. Thukla Pass memorials
 
-![Thukla Pass ](/images/blog/images%20%2813%29-001.jpg "Thukla Pass ")
+![Thukla Pass](/images/blog/images%20%2813%29-001.jpg "Thukla Pass")
 
 Above Dingboche, cairns and prayer flags at Thukla Pass honour climbers who died on Everest. It is a quiet, moving place to pause.
 
 ### 8. The Khumbu Glacier
 
-![ Khumbu Glacier](/images/blog/khumbu-icefall.opt.jpg " Khumbu Glacier")
+![Khumbu Glacier](/images/blog/khumbu-icefall.opt.jpg "Khumbu Glacier")
 
 Beyond Lobuche, the landscape turns to rock and ice. The trail runs beside the Khumbu Glacier, where moraine ridges and frozen pools replace the forests below.
 
