@@ -84,7 +84,7 @@ Lakhe Nach is a lively masked dance rooted in Newar culture. The dancer's fierce
 
 **Gai Jatra**
 
-![Gai jatra Celebration in Aarughat ](/images/blog/475817768_1167433174955802_3919785597105031512_n-001.jpg "Gai jatra Celebration in Aarughat ")
+![Gai jatra Celebration in Aarughat](/images/blog/475817768_1167433174955802_3919785597105031512_n-001.jpg "Gai jatra Celebration in Aarughat")
 
 Gai Jatra honours family members who died during the past year. Remembrance blends with processions, costumes and humour. It falls the day after Janai Purnima, usually in August.
 
@@ -184,6 +184,8 @@ Read more: [Manaslu Circuit Trek permits, costs and how to get them](https://wav
 ***
 
 ## When is the best time to trek Manaslu from Aarughat?
+
+![Manaslu Circuit Trek in September](/images/blog/suspension-bridge-in-manaslu-circuit-trekking-1201.jpg "Manaslu Circuit Trek in September")
 
 - **Late September to November:** the most popular season, with clear views. October is especially reliable.
 - **March to May:** milder days and rhododendron blooms.
