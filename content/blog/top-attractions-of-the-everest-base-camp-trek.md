@@ -163,7 +163,7 @@ The best time for the Everest Base Camp trek is spring (March to May) or autumn 
 
 Spring is a favourite for trekkers who want colour and climbing-season energy. Rhododendrons bloom in the lower forests, and expedition teams gather at Base Camp, mainly in April and May. Book flights and rooms early.
 
-Autumn: late September to November
+**Autumn: late September to November**
 
 Autumn is ideal for photography. Skies are often clear from Kala Patthar, Tengboche and Namche Bazaar. Early September can still be wet, and October lodges and Lukla flights fill quickly.
 
