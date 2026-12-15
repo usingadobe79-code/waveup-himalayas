@@ -2,7 +2,7 @@
 title: Top 10 Must-Try Nepalese Cuisine & Dishes
 date: 2026-12-15
 excerpt: Discover Nepalese cuisine with 10 must-try dishes, from momo to dal bhat, plus what to eat on trek. A food guide from WaveUp Himalayas, Kathmandu.
-coverImage: /images/blog/images (14)-1.jpg
+coverImage: /images/blog/best-food-to-try-in-nepal.jpg
 author: Gaurav Lamichhane
 draft: false
 relatedPackages:
@@ -94,7 +94,7 @@ Gundruk is made from leafy greens that are fermented and dried in the sun. In so
 
 **7. Choila**
 
-![](/images/blog/buff-choila-001.jpg)
+![Choila](/images/blog/buff-choila-001.jpg "Choila")
 
 Choila is a Newari dish of grilled or boiled buffalo meat, marinated with mustard oil, ginger, garlic, chilli and spices. It is served cold or at room temperature, often with beaten rice. It is smoky and spicy, so take your first bite carefully. It is usually found in the Kathmandu Valley rather than on trek.
 
