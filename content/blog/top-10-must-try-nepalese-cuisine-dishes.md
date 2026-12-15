@@ -86,7 +86,7 @@ Thukpa is a hearty noodle soup with Tibetan origins, found across Nepal's mounta
 
 **6. Gundruk Soup (Gundruk ko Jhol)**
 
-![ Gundruk Soup (Gundruk ko Jhol)](/images/blog/images%20%286%29-001.jpg " Gundruk Soup (Gundruk ko Jhol)")
+![Gundruk Soup (Gundruk ko Jhol)](/images/blog/images%20%286%29-001.jpg "Gundruk Soup (Gundruk ko Jhol)")
 
 Gundruk is made from leafy greens that are fermented and dried in the sun. In soup it tastes sour, earthy and savoury, and it gives a distinctly Nepali flavour you will not find elsewhere. It is traditional village food and is often eaten with rice or dhido.
 
@@ -130,6 +130,8 @@ Juju dhau is a creamy, lightly sweet yogurt set in a clay pot, and it comes from
 
 A good meal in Nepal is rarely complete without something warm to drink. These three are the ones visitors remember most.
 
+![Tongba (warm millet drink)](/images/blog/images%20%2816%29-001.jpg "Tongba (warm millet drink)")
+
 - **Masala chiya (spiced milk tea):** Black tea boiled with milk, sugar and spices such as cardamom, ginger and cinnamon. It is the national hot drink, served at tea shops, in homes and in trekking lodges. Try it at breakfast or on a cold afternoon.
 - **Tongba (warm millet drink):** A traditional drink from eastern Nepal, linked to the Limbu community. Fermented millet is placed in a wooden or metal mug, hot water is poured over it, and you sip it through a bamboo straw. Refill the mug with hot water as you go. It contains alcohol, so drink it slowly, and avoid it on trek days at high altitude.
 - **Lemon-ginger-honey tea:** A simple hot drink made with fresh ginger, lemon and honey. It is a common order in trekking lodges on cold evenings and is popular with trekkers because it is warm and soothing.
@@ -141,6 +143,8 @@ A good meal in Nepal is rarely complete without something warm to drink. These t
 ## Best Nepali Food in Kathmandu
 
 Kathmandu is the easiest place to try nearly every dish on this list in one week. A few ideas for planning:
+
+<figure><img src="/images/blog/ef5fd489-6967-418f-9c67-005.jpg" alt="Happy Yak Cafe, Thamel" title="Happy Yak Cafe, Thamel"><figcaption>A relaxed open-air restaurant in Thamel, Kathmandu, where travellers can try momo, dal bhat and other Nepali dishes.</figcaption></figure>
 
 - **Thamel:** Many restaurants serve momo, dal bhat and thukpa close to our office, which is handy at the start or end of a trip.
 - **Patan and Bhaktapur:** Good for Newari food such as samay baji, choila, yomari and juju dhau.
@@ -165,6 +169,8 @@ Food on trek is simple and practical. Teahouses and lodges offer menus with dal 
 On our [Everest Base Camp Trek](https://waveuphimalayas.com/packages/everest-base-camp-trek/), you stay in teahouses along the Khumbu trail. Expect dal bhat, thukpa, momo and noodle soups. Food becomes simpler and more limited as you climb. Your guide can help you order well each day.
 
 **Food on the Annapurna Region Treks**
+
+![Food during the Annapurna Region Treks](/images/blog/IMG_4479-scaled-001.jpg "Food during the Annapurna Region Treks")
 
 The Annapurna side of Nepal has a wide range of lodges, so menus are often broader. Our [Annapurna Base Camp Trek](https://waveuphimalayas.com/packages/annapurna-base-camp-trek/), [Annapurna Circuit Trek](https://waveuphimalayas.com/packages/annapurna-circuit-trek/) and [Ghorepani Poon Hill Trek](https://waveuphimalayas.com/packages/ghorepani-poon-hill-trek/) pass through villages where you can try local dishes such as dal bhat, dhido and thukpa. The Poon Hill package includes breakfast and a farewell dinner.
 
@@ -241,6 +247,8 @@ Your WaveUp Himalayas guide can explain local customs as you go, so you never ne
 ## Festival Foods in Nepal: Dashain, Tihar and Yomari Punhi
 
 Nepal's festivals are a good time to taste food that is hard to find on an ordinary day. Dates change each year with the lunar calendar, so check them before you plan a trip around one.
+
+<figure><img src="/images/blog/images%20%2817%29-001.jpg" alt="Dashain Meal" title="Dashain Meal"><figcaption>A Dashain feast in Nepal, with dishes shared at home during the country's biggest festival.</figcaption></figure>
 
 - **Dashain (autumn):** Nepal's biggest festival. Families gather for large meals, and many households serve meat dishes and share tika blessings.
 - **Tihar (autumn, a few weeks after Dashain):** The festival of lights. Sweets and fried breads, including sel roti, fill homes and shops.
