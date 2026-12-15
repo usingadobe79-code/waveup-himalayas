@@ -108,6 +108,8 @@ Goru Judhai, or bull fighting, is a traditional festive spectacle that draws cro
 
 Even a short stop can add depth to your Manaslu journey.
 
+<figure><img src="/images/blog/485030583_2106382773148856_2213626792850669164_n-001.jpg" alt="" title="Hotel Kantipur Aarughat, Gorkha"><figcaption>Hotel Kantipur, one of the finest places in Aarughat Bazaar to enjoy delicious local food and experience authentic Nepali hospitality.</figcaption></figure>
+
 - **Walk the bazaar:** notice the old market street and the rhythm of daily hill-town life.
 - **Pause by the Budhi Gandaki:** this is the river you will follow toward the high mountains. Stay well back from the water's edge.
 - **Try a local meal:** a plate of dal bhat is a good way to refuel before the rough road.
