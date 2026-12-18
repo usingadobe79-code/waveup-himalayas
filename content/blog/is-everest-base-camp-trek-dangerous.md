@@ -2,7 +2,7 @@
 title: Is Everest Base Camp trek dangerous?
 date: 2026-12-18
 excerpt: Is Everest Base Camp trek dangerous? Learn the real risks, altitude sickness, Lukla flights and safety tips from WaveUp Himalayas, Kathmandu.
-coverImage: /images/blog/Everest-Base-Camp-trek-1024x768.jpg
+coverImage: /images/blog/6a9771fa5669d4b51e3b112b_6a9771f89aad9ee4bb33dfeb_everest-base-camp-trek-header.jpg
 author: Gaurav Lamichhane
 draft: false
 relatedPackages:
