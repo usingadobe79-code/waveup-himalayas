@@ -59,7 +59,7 @@ Several factors combine to make the **Everest Base Camp Trek** a serious underta
 
 The primary reason **Everest Base Camp Trek is difficult** is altitude. The trek reaches **5,364m (17,598ft)** at Base Camp and **5,545m (18,193ft)** at Kala Patthar.
 
-![](/images/blog/everest-base-camp-trek-distance-altitude-map.jpg "Everest Base Camp Altitude")
+![](/images/blog/ebc-elevation-profile.png "Everest Base Camp Altitude")
 
 At these elevations, oxygen levels drop to roughly **50% of sea-level oxygen**. This makes every step harder, even on flat ground. Simple tasks like tying your shoes or climbing stairs at the teahouse leave you breathless.
 
