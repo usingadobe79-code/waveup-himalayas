@@ -117,7 +117,7 @@ Autumn offers the best overall conditions for trekking and mountain views, makin
 
 Spring is the **second-best time to visit Nepal**, featuring blooming rhododendrons, warming weather, and Everest summit season.
 
-![](/images/blog/1717482117_TMVrf_phewa-lake.opt-001.webp)
+![Spring (March to May)](/images/blog/1717482117_TMVrf_phewa-lake.opt-001.webp "Spring (March to May)")
 
 - **Weather:** Warming across the country; pleasant days at lower altitudes, cold at higher elevations.
 - **Mountain Views:** Generally clear in March and early April; haze and dust build below 3,000m by late April.
@@ -131,7 +131,7 @@ Spring is ideal for rhododendron lovers, photographers, and Everest enthusiasts 
 
 Monsoon is the **worst time to visit Nepal** for trekking, with heavy rain, landslides, and dangerous trails—but a few rain-shadow areas remain trekkable.
 
-![](/images/blog/Misty-terraced-valley-in-green-hues.png)
+![Monsoon (June to September)](/images/blog/Misty-terraced-valley-in-green-hues.opt.jpg "Monsoon (June to September)")
 
 - **Weather:** Hot, humid, and constantly wet; 80% of annual rainfall occurs during these months.
 - **Trekking Conditions:** Muddy, slippery, and treacherous; landslides, flash floods, and leeches are common.
@@ -207,7 +207,7 @@ Most treks in Nepal require at least one permit—some need two or three. Rules 
 
 **Restricted Areas (Upper Mustang, Manaslu, Dolpo, Kanchenjunga)**
 
-![](/images/blog/manaslu-circuit-trek-all-you-need-to-know1.webp "Manaslu Circuit Trek")
+![](/images/blog/manaslu-circuit-trek-all-you-need-to-know1.opt-001.jpg "Manaslu Circuit Trek")
 
 - Restricted Area Permit — USD 50/day (Upper Mustang), USD 70/week (Manaslu, October–November), USD 10/day (other months)
 - TIMS Card — Required
@@ -237,49 +237,48 @@ Most treks require a **TIMS card or local permit** plus a **national park entry 
 
 ## Best Places to Visit in Nepal
 
-Nepal packs incredible variety into a small country. Here are the top places to add to your itinerary.
+Nepal packs incredible variety into a small country. In a single trip you can wander ancient temple squares, watch rhinos from a jeep, and stand beneath the world’s highest peaks. Here are the places most worth adding to your itinerary.
 
 **Kathmandu Valley**
 
-![](/images/blog/Kathmandu.jpg "Kathmandu")
+![](/images/blog/things-to-do-in-kathmandu-2023.jpg "Kathmandu")
 
-Seven UNESCO World Heritage Sites, including Kathmandu, Patan, and Bhaktapur Durbar Squares, Swayambhunath, Boudhanath, and Pashupatinath. Best for culture and history.
+Most journeys start here, and it has seven UNESCO World Heritage Sites within a short drive of each other. Walk the medieval Durbar Squares of Kathmandu, Patan and Bhaktapur, watch pilgrims circle the great stupa at Boudhanath, climb to Swayambhunath (the “Monkey Temple”) for valley views, and see the riverside cremation ghats at Pashupatinath. Give it at least 2–3 days. Best for culture, history and food.
 
 **Pokhara**
 
 ![](/images/blog/Pokhara_Travel_Guide_e0a6b33f57.avif "Pokhara")
 
-Lakeside city with Phewa Lake, Sarangkot sunrise views, World Peace Pagoda, and Devi's Fall. Gateway to Annapurna treks. Best for relaxation and adventure.
+A relaxed lakeside city under the Annapurna range. Take a boat on Phewa Lake, head up to Sarangkot for sunrise over the peaks, and visit the World Peace Pagoda and Devi’s Fall. It is also where most Annapurna treks begin, and where you can try paragliding, one of the best places in the world for it. Best for relaxation and adventure.
 
 **Chitwan National Park**
 
-![](/images/blog/chitwan-jungle-safari-2.webp "Chitwan National Park")
+![](/images/blog/chitwan-jungle-safari-003.jpg "Chitwan National Park")
 
-UNESCO Natural World Heritage Site. Spot one-horned rhinos, Bengal tigers, and 525 bird species on jungle safaris. Best for wildlife.
-
+A UNESCO Natural World Heritage Site in the southern lowlands. Jungle safaris here give you a real chance of spotting one-horned rhinos, along with deer, crocodiles, elephants and over 500 bird species. Tigers are present but rarely seen. Stay at least two nights to get several safaris in. Best for wildlife and a warm, flat break from the mountains.
 **Lumbini**
 
 ![](/images/blog/images%20%285%29.jpg)
 
-Birthplace of Lord Buddha. UNESCO site with Mayadevi Temple, Ashokan Pillar, and international monasteries. Best for spiritual travel.
+The birthplace of Siddhartha Gautama, the Buddha, and a UNESCO World Heritage Site. You can visit the Mayadevi Temple, the Ashokan Pillar and the sacred garden, then walk through the monastery zone, where Buddhist communities from many countries have built their own temples. The mood is quiet and reflective. Best for spiritual travel.
 
 **Everest Region**
 
-![](/images/blog/Everest-Base-Camp-trek-1024x768.jpg "Everest Base Camp")
+![](/images/blog/Everest-Base-Camp-trek-1025.jpg "Everest Base Camp")
 
-Everest Base Camp, Namche Bazaar, Tengboche Monastery, and Khumbu Glacier. Best for trekking and Sherpa culture.
+Home to the Everest Base Camp trek, which most trekkers begin with a scenic flight to Lukla. The route passes through Sherpa villages such as Namche Bazaar, the famous Tengboche Monastery and the Khumbu Glacier, with Everest, Lhotse and Ama Dablam in view along the way. It is demanding, so plan acclimatization days. Best for trekking and Sherpa culture.
 
 **Annapurna Region**
 
-![](/images/blog/Annaourna%20base%20camp%20trek%20in%20spring.webp "Annapurna Base Camp")
+![](/images/blog/Annaourna%20base%20camp%20trek%20in%20spring.opt-001.jpg "Annapurna Base Camp")
 
-Poon Hill, Thorong La Pass, Annapurna Base Camp, and Ghorepani. Best for varied treks and mountain views.
+Probably the most varied trekking area in Nepal. It offers short, easy routes like Ghorepani Poon Hill (a sunrise favourite), the classic Annapurna Base Camp trek, and the demanding Annapurna Circuit over Thorong La Pass. Landscapes shift from rice terraces and rhododendron forest to high desert. Best for varied treks and mountain views.
 
 **Hidden Gems**
 
 ![](/images/blog/rara-lake-by-jeep.webp "Rara Lake")
 
-Phoksundo Lake (Dolpa), Rara Lake (Mugu), Tsum Valley, Nar Phu Valley, Bandipur, and Ilam. Best for solitude and authentic culture.
+If you want fewer crowds, head to Phoksundo Lake in Dolpo, with its turquoise water, or Rara Lake in Mugu, Nepal’s largest lake. Tsum Valley and Nar Phu Valley offer remote Tibetan-influenced culture. Bandipur is a preserved Newari hill town, and Ilam is known for tea gardens and green hills. Several of these need extra permits or a longer journey, so plan ahead. Best for solitude and authentic culture.
 
 From heritage cities and jungle safaris to the world's greatest trekking routes, Nepal's best places suit every type of traveler.
 
