@@ -34,7 +34,7 @@ faqs:
 tables: []
 ---
 
-At **WaveUp Himalayas**, one of the questions we hear most from travelers is simple: **Where is Nepal located?** It’s a fair question. Nepal is a small country, and on many **Nepal world map** views, it can be easy to miss. But once you find it, you’ll see why it stands out.
+9\`At **WaveUp Himalayas**, one of the questions we hear most from travelers is simple: **Where is Nepal located?** It’s a fair question. Nepal is a small country, and on many **Nepal world map** views, it can be easy to miss. But once you find it, you’ll see why it stands out.
 
 Nepal is located in **South Asia**, along the **Himalayas**, between **India and China**. It is a **landlocked country**, bordered by China to the north and India to the south, east, and west. Its capital is **Kathmandu**. Many people also ask, **“What country is Nepal in?”** or **“Is Nepal in India or China?”** The answer is clear: Nepal is its own independent country, not part of India or China.
 
