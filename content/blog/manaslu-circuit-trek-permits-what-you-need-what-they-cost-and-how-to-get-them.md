@@ -158,10 +158,6 @@ Submit these to your agency at least six to eight weeks before departure, especi
 
 **Planning too close to your departure date.** Peak-season permits and guide availability tighten months in advance. October and April departures are especially competitive now that Manaslu trekker numbers have grown significantly.
 
-***
-
-## Let Wave Up Himalayas Handle Your Manaslu Permits
-
 The permit process for the **[Manaslu Circuit Trek](https://waveuphimalayas.com/packages/manaslu-circuit-trek/)** is not complicated once you understand it—but it is unforgiving of mistakes. Missing paperwork, an unregistered operator, or a last-minute booking can mean watching your departure date pass while you're still sorting documents in Kathmandu.
 
 At **Wave Up Himalayas**, permits are part of every [**Manaslu package.** ](https://waveuphimalayas.com/packages/#manaslu-langtang)We collect your documents, process the RAP, MCAP, and ACAP through our registered agency partnership, and confirm everything is in order before you meet your guide. You focus on training and packing; we handle the bureaucracy.
