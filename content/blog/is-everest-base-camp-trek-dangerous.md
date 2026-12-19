@@ -138,7 +138,7 @@ Weather can delay helicopters, which is another reason not to keep climbing whil
 
 ## How Hard Is the Everest Base Camp Trek? Fitness and Difficulty
 
-**Everest Base Camp trek difficulty** is usually described as moderate to challenging. The challenge is not technical climbing. It is the length of the trek (long days of walking over about two weeks), the altitude and the basic conditions.
+**[Everest Base Camp trek difficulty](https://waveuphimalayas.com/blog/how-difficult-is-everest-base-camp-trek/)** is usually described as moderate to challenging. The challenge is not technical climbing. It is the length of the trek (long days of walking over about two weeks), the altitude and the basic conditions.
 
 Typical days involve several hours on foot, with ups and downs along the valley. You do not need to be an athlete, but you should be comfortable walking for several hours a day, several days in a row.
 
@@ -194,7 +194,7 @@ If you are not sure what to bring, ask us for a packing list when you enquire.
 
 **Acclimatization That Works**
 
-![ Namche Bazaar](/images/blog/image_processing20190412-4-020.opt.jpg " Namche Bazaar")
+![Namche Bazaar](/images/blog/image_processing20190412-4-020.opt.jpg "Namche Bazaar")
 
 Good **Everest Base Camp acclimatization** is the single most important safety factor. General mountain medicine guidance for trekking above about 3,000 m is to avoid raising your sleeping altitude too quickly and to include rest days. In practice, that is why a well-planned itinerary spends extra nights in places like Namche Bazaar and Dingboche, and often includes short “climb high, sleep low” walks.
 
@@ -273,7 +273,7 @@ If you are thinking about the broader picture of travelling in Nepal next year, 
 
 ## Who Should Think Twice Before Going
 
-![ Everest Base Camp Heli Tour](/images/blog/Everest-Base-Camp-Helicopter-Tour-Cost-with-Landing.jpg " Everest Base Camp Heli Tour")
+![Everest Base Camp Heli Tour](/images/blog/Everest-Base-Camp-Helicopter-Tour-Cost-with-Landing.jpg "Everest Base Camp Heli Tour")
 
 This trek is not right for everyone. Speak to your doctor first, and think carefully, if you have:
 
