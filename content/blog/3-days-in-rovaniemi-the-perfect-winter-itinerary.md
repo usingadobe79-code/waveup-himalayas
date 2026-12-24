@@ -52,9 +52,9 @@ This Rovaniemi winter itinerary starts gently in town, then moves out to the Arc
 
 ### Day 1: Arktikum, the riverside and sauna
 
-![ Arktikum](/images/blog/aba.jpg " Arktikum")
+![Arktikum](/images/blog/aba.jpg "Arktikum")
 
-Begin at [Arktikum](https://arktikum.fi/en/visit/tickets/), a science centre and museum about Arctic nature and life in Lapland. Allow one to two hours. Standard admission was €22 in 2026. From December to February it [opens daily from 10:00 to 18:00](https://arktikum.fi/en/2025/11/14/opening-hours/), but it closes on 24 December.
+Begin at Arktikum, a science centre and museum about Arctic nature and life in Lapland. Allow one to two hours. Standard admission was €22 in 2026. From December to February it opens daily from 10:00 to 18:00, but it closes on 24 December.
 
 Around midday, walk along the Kemijoki riverside towards the Lumberjack’s Candle Bridge while there is some light. Spend the afternoon in the city centre around Koskikatu, where you can eat, shop and pick up any missing winter gear.
 
@@ -62,11 +62,11 @@ In the evening, book a Finnish sauna. Some experiences include a dip through a h
 
 ### Day 2: Santa Claus Village and northern lights
 
-![Santa Claus Village ](/images/blog/bzb.jpg "Santa Claus Village ")
+![Santa Claus Village](/images/blog/bzb.jpg "Santa Claus Village")
 
-[Santa Claus Village](https://santaclausvillage.info/info-and-tips/faq/) is about 8 km north of the centre. Local bus number 8 runs there all year, and taxis are available.
+Santa Claus Village is about 8 km north of the centre. Local bus number 8 runs there all year, and taxis are available.
 
-Go early. Meeting Santa is free, while official photos and most activities cost extra. Santa’s Office is [open daily from 08:00 to 20:00](https://radicalstorage.com/travel/santa-claus-village-rovaniemi/) from 30 November 2026 to 3 January 2027. Hours differ outside these dates.
+Go early. Meeting Santa is free, while official photos and most activities cost extra. Santa’s Office is open daily from 08:00 to 20:00 from 30 November 2026 to 3 January 2027. Hours differ outside these dates.
 
 Send a postcard from the post office, step across the marked Arctic Circle line and choose a husky or reindeer ride. Ask operators how long you will actually be on the sled, how the animals are rested and whether warm overalls are included.
 
@@ -76,9 +76,9 @@ At night, join a northern lights tour or find a safe, dark viewing spot. The bes
 
 ![Ranua Wildlife Park](/images/blog/hero.jpg "Ranua Wildlife Park")
 
-Take a day trip to [Ranua Wildlife Park](https://ranuaresort.com/en/wildlife-park/), about 80 km and an hour’s drive from Rovaniemi. It is open all year, opens at 10:00 and is home to Arctic and northern animals, including polar bears. Closing times change by season.
+Take a day trip to Ranua Wildlife Park, about 80 km and an hour’s drive from Rovaniemi. It is open all year, opens at 10:00 and is home to Arctic and northern animals, including polar bears. Closing times change by season.
 
-You can travel by scheduled bus, organised shuttle or hire car. One [shuttle listing](https://visitfinland.com/es/product/1cac2c1f-d1e5-4162-8e82-9521fc66607a/ranua-bus) shows €60 per adult return, park entry not included, leaving at 10:00 and returning at 15:00. Check the current price and timetable before booking.
+You can travel by scheduled bus, organised shuttle or hire car. One shuttle listing shows €60 per adult return, park entry not included, leaving at 10:00 and returning at 15:00. Check the current price and timetable before booking.
 
 Back in Rovaniemi, end your trip on the trails at Ounasvaara hill. Take a headlamp, stay on marked routes and keep off ski tracks when walking.
 
@@ -86,26 +86,22 @@ Back in Rovaniemi, end your trip on the trails at Ounasvaara hill. Take a headla
 
 ## Rovaniemi travel guide: practical information
 
-### Getting there and around without a car
+**Getting there and around without a car**
 
 - **By air:** Flights from Helsinki take about 1 hour 20 minutes. Some European cities have seasonal direct flights. The airport is about 10 km from the centre.
-- **By night train:** VR runs [sleeper trains from Helsinki](https://visitrovaniemi.fi/?p=66833), taking roughly 12 hours.
+- **By night train:** VR runs sleeper trains from Helsinki, taking roughly 12 hours.
 - **By bus:** Long-distance coaches link Rovaniemi with Helsinki and other Lapland towns.
 - **Around town:** The centre is walkable. Use local buses, airport transfers, taxis and tour shuttles for places further out.
 
-***
-
-### Where to stay, costs and entry rules
+**Where to stay, costs and entry rules**
 
 **City-centre hotels** suit first visits and travellers without a car. **Santa Claus Village** puts you close to the main attractions. **Glass igloos and wilderness cabins** offer quiet and darker skies, but check transfer costs first.
 
 Your total cost depends mostly on dates, accommodation and the number of guided activities. December is especially expensive. Compare live rates, and budget separately for flights, rooms, meals, transfers, tours and clothing hire.
 
-This itinerary needs no trekking permit. Finland is in the Schengen Area, so check the visa rules for your passport. Non-EU short-stay visitors may be registered under the EU’s Entry/Exit System, with exemptions. The separate ETIAS authorisation for visa-free visitors has not started; it is [currently planned for April to June 2027](https://visasnews.com/en/european-commission-now-plans-to-launch-etias-between-april-and-june-2027/).
+This itinerary needs no trekking permit. Finland is in the Schengen Area, so check the visa rules for your passport. Non-EU short-stay visitors may be registered under the EU’s Entry/Exit System, with exemptions. The separate ETIAS authorisation for visa-free visitors has not started; it is currently planned for April to June 2027.
 
-***
-
-### What to wear and how to stay safe
+**What to wear and how to stay safe**
 
 Temperatures can fall far below freezing. Dress in layers:
 
@@ -129,9 +125,7 @@ A little planning makes 3 days in Rovaniemi far more relaxed. Keep these points 
 - **Ask what a tour includes.** Confirm hotel pickup, warm clothing, meals, group size and the cancellation policy.
 - **Protect your phone and camera.** Cold drains batteries quickly, so carry a spare in an inside pocket.
 
-***
-
-### How difficult is this trip?
+**How difficult is this trip?**
 
 This is an easy trip for most travellers, with no trekking or altitude involved. The main challenges are cold, ice and darkness. If you have limited mobility, ask providers about snowy paths, sled access and step-free transport before booking.
 
