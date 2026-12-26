@@ -110,7 +110,7 @@ Trekking is the reason many travellers come. Prices below are our listed startin
 
 **Everest region**
 
-![ Everest Base Camp Trek](/images/blog/6a9771fa5669d4b51e3b112b_6a9771f89aad9ee4bb33dfeb_everest-base-camp-trek-header.jpg " Everest Base Camp Trek")
+![Everest Base Camp Trek](/images/blog/6a9771fa5669d4b51e3b112b_6a9771f89aad9ee4bb33dfeb_everest-base-camp-trek-header.jpg "Everest Base Camp Trek")
 
 The Everest Base Camp trek passes Sherpa villages, Namche Bazaar and Tengboche Monastery on the way to 5,364 m. Kala Patthar, at 5,545 m, gives the classic view of Everest. It is a demanding walk at high altitude, with acclimatization days built in.
 
@@ -175,7 +175,7 @@ Most visitors can get a visa on arrival. The [Nepal Tourism Board](https://ntb.g
 | Manaslu | Restricted-area permit and conservation area permits |
 | Upper Mustang | Restricted-area permit (US$50 per person per day) and Annapurna Conservation Area permit |
 
-TIMS is the trekkers’ registration card. Fees and rules change, so we confirm them when you book. Source: [2026 permit summary](https://trekhimal.com/blog/trekking-and-climbing-permits-in-nepal/).
+TIMS is the trekkers’ registration card. Fees and rules change, so we confirm them when you book.
 
 **Do you need a guide?**
 
@@ -187,7 +187,7 @@ Since April 2023, foreign trekkers in national parks, conservation areas and res
 
 Your total depends on the route, trip length, group size and comfort level. Budget separately for international flights, visa, travel insurance, tips and personal spending. Ask for a written list of inclusions before comparing prices.
 
-![Lukla Airport ](/images/blog/lukla%20airport%20landing-001-1.jpg "Lukla Airport ")
+![Lukla Airport](/images/blog/lukla%20airport%20landing-001-1.jpg "Lukla Airport")
 
 - **Transport:** Tourist buses and private vehicles link the main towns. Road journeys can be slow, so allow spare time. Domestic flights save hours.
 - **Flights to Lukla:** Weather often causes delays, and flights may leave from Ramechhap in busy seasons. See [what to expect on the Lukla flight](https://waveuphimalayas.com/blog/flight-to-lukla-safety-delays-what-to-expect/).
