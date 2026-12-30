@@ -144,6 +144,8 @@ Nepal is not only about mountains and trekking. For Finnish travelers who enjoy 
 
 ![](/images/blog/chitwan-jungle-safari-2.webp "Chitwan Jungle Safari")
 
+> Planning a trip to Nepal from Finland? Contact Gaurav Lamichhane, a Finland-based member of the WaveUp Himalayas team, on **[WhatsApp at +358 44 933 6839](https://wa.me/358449336839)** for guidance on trekking packages, costs and itinerary planning, and let's plan your Himalayan adventure! 🇳🇵
+
 **Wildlife highlights:**
 
 - **Chitwan National Park** – Explore one of Nepal's best-known wildlife destinations.
@@ -201,10 +203,6 @@ One of the great things about Nepal is that you do not need to be a professional
 From the **Himalayas and diverse nature to rich culture, wildlife, food and adventure**, Nepal offers Finnish travelers an experience far beyond a typical holiday. Whether you are planning your first **Nepal trip from Finland**, a relaxing holiday or an unforgettable Himalayan trek, Nepal has something for you.
 
 ***
-
-> Have questions about travelling to Nepal, trekking packages, costs or itinerary planning? I'm **Gaurav Lamichhane**, based in Finland and part of the WaveUp Himalayas team. Feel free to contact me for travel guidance and further information.
-
-> **WhatsApp:** **[+358 44 933 6839](https://wa.me/358449336839)**
 
 **If you are looking for Tour Packages please** **[click here](https://waveuphimalayas.com/#packages)**
 
