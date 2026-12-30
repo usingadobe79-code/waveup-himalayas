@@ -204,6 +204,10 @@ From the **Himalayas and diverse nature to rich culture, wildlife, food and adve
 
 > Have questions about travelling to Nepal, trekking packages, costs or itinerary planning? I'm **Gaurav Lamichhane**, based in Finland and part of the WaveUp Himalayas team. Feel free to contact me for travel guidance and further information.
 
-### **WhatsApp:** [+358 44 933 6839](https://wa.me/358449336839)
+> **WhatsApp:** **[+358 44 933 6839](https://wa.me/358449336839)**
 
 > _Let's plan your Himalayan adventure!_ 🇳🇵
+
+**If you are looking for Tour Packages please** **[click here](https://waveuphimalayas.com/#packages)**
+
+**If you need any further information, please** [**contact us**](https://waveuphimalayas.com/#contact)**, Email:** **[info@waveuphimalayas.com](mailto:info@waveuphimalayas.com)**  **Phone** **[(Whatsapp or Viber +977 9861992878)](https://wa.me/+9779861992878)**
