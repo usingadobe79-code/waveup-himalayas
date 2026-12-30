@@ -33,6 +33,7 @@ faqs:
     answer: Yes. WaveUp Himalayas can help arrange customized Nepal tours, trekking adventures, cultural experiences, wildlife activities and other travel experiences.
   - question: How do I start planning my Nepal trip?
     answer: Decide your travel dates, budget and preferred experiences, then contact WaveUp Himalayas to create an itinerary that suits your interests and travel style.
+tables: []
 ---
 
 Nepal is a fascinating destination for Finnish travelers looking for something different from a typical European holiday. From the breathtaking Himalayas and Mount Everest to peaceful lakes, ancient temples, traditional villages and wildlife-filled national parks, Nepal offers a unique mix of nature, culture and adventure. Whether you are interested in trekking, exploring local culture, enjoying outdoor activities or simply experiencing a new part of the world, Nepal has something to offer. For travelers planning **Nepal travel from Finland**, this guide explains why Nepal is worth visiting and what you should know before planning your journey.
@@ -201,6 +202,8 @@ From the **Himalayas and diverse nature to rich culture, wildlife, food and adve
 
 ***
 
-**If you are looking for Tour Packages please** [**click here**](https://waveuphimalayas.com/#packages)
+> Have questions about travelling to Nepal, trekking packages, costs or itinerary planning? I'm **Gaurav Lamichhane**, based in Finland and part of the WaveUp Himalayas team. Feel free to contact me for travel guidance and further information.
 
-**If you need any further information, please** [**contact us**](https://waveuphimalayas.com/#contact)**, Email:** [**info@waveuphimalayas.com**](mailto:info@waveuphimalayas.com)  **Phone** [**(Whatsapp or Viber +977 9861992878)**](https://wa.me/+9779861992878)
+### **WhatsApp:** [+358 44 933 6839](https://wa.me/358449336839)
+
+> _Let's plan your Himalayan adventure!_ 🇳🇵
