@@ -104,8 +104,6 @@ The classic Nepali meal is _dal bhat_: lentil soup and rice with vegetables and 
 
 Finns also enjoy salmon soup, Karelian pies and berries from the forest. Nepali favourites include _momo_ (dumplings), _sel roti_ (a ring-shaped rice bread) and Newari dishes in the Kathmandu Valley.
 
-**Photo idea:** salmon soup with rye bread, beside a full dal bhat plate.
-
 ### **7. Sharing and table manners**
 
 Food or drink that has touched someone’s mouth is considered _jutho_, or impure, in Nepal. Don’t offer a bite from your fork or drink straight from a shared bottle. Give and receive things with your right hand or both hands.
